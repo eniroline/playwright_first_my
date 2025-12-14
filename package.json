@@ -1,0 +1,25 @@
+{
+  "name": "playwright_first",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/eniroline/playwright_first#readme",
+  "bugs": {
+    "url": "https://github.com/eniroline/playwright_first/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eniroline/playwright_first.git"
+  },
+  "license": "ISC",
+  "author": "Olena",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.2"
+  }
+}
